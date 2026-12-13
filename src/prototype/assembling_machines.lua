@@ -4,7 +4,7 @@ local assembler_1 = table.deepcopy(data.raw["assembling-machine"]["crash-site-as
 local assembler_2 = table.deepcopy(data.raw["assembling-machine"]["crash-site-assembling-machine-2-repaired"])
 
 for _, assembler in pairs({ assembler_1, assembler_2 }) do
-    assembler.crafting_categories = { "crafting", "basic-crafting" }
+    assembler.crafting_categories = { "crafting" }
     assembler.crafting_speed = 0.33
     assembler.flags = common.flags
     assembler.localised_description = {
